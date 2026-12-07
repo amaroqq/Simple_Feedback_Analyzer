@@ -10,6 +10,16 @@ A Python-based tool that automatically analyzes student course feedback using **
 * **Smart Sorting:** Sort feedback by ID, Category, or Sentiment (logically ordered: Negative → Neutral → Positive).
 * **Exportable Data:** Saves all analysis to a local `data.json` file.
 
+## 📸 Screenshots
+
+### Dashboard Overview
+
+![Dashboard overview showing the sentiment distribution chart and feedback table](screenshots/Screenshot_20261208_000700.png)
+
+### Feedback Table
+
+![Feedback table showing categorized comments and their sentiment labels](screenshots/Screenshot_20261208_000816.png)
+
 ## 🛠️ Prerequisites
 
 * Python 3.8+
