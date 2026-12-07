@@ -1,7 +1,7 @@
 import time
 import json
 import csv
-from mistralai import Mistral
+from mistralai.client import Mistral
 
 # --- CONFIGURATION ---
 API_KEY = "mistral-experimental-key"  # <--- PASTE KEY HERE
